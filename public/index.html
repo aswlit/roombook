@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoomBook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Экран входа / регистрации ===== -->
+<div class="auth" id="auth" hidden></div>
+
+<!-- ===== Приложение ===== -->
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <div class="brand"><span class="logo">R</span><div>RoomBook<small id="brand-sub"></small></div></div>
+    <nav role="tablist" id="tabs"></nav>
+    <div class="side-bottom">
+      <div id="side-lang"></div>
+      <div class="me" id="me"></div>
+    </div>
+  </aside>
+  <div class="content">
+    <div class="topbar">
+      <h2 id="page-title"></h2>
+      <div class="topbar-right"><span class="clock" id="clock"></span></div>
+    </div>
+    <main>
+      <div class="stats-grid" id="stats"></div>
+      <div id="view"></div>
+    </main>
+  </div>
+</div>
+
+<!-- ===== Модальное окно ===== -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head"><h3 id="modal-title"></h3><button class="icon-btn" id="modal-x" type="button" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="i18n.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
