@@ -473,10 +473,10 @@ app.post('/api/bookings', async (req, res) => {
       await conn.rollback();
       return fail(res, 404, 'room_not_found');
     }
-    if (n > room.capacity) {
-      await conn.rollback();
-      return fail(res, 400, 'capacity', { room: room.name, cap: room.capacity });
-    }
+   // if (n > room.capacity) {
+    //  await conn.rollback();
+      //return fail(res, 400, 'capacity', { room: room.name, cap: room.capacity });
+    //}
 
     // Пересечение интервалов: начало < чужой конец И конец > чужое начало
     const [clash] = await conn.query(
